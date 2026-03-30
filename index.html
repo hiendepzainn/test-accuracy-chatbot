@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Bảng câu hỏi - trả lời</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      th,
+      td {
+        border: 1px solid #ccc;
+        padding: 10px;
+        vertical-align: top;
+      }
+      th {
+        background-color: #f4f4f4;
+      }
+      td:nth-child(2) {
+        background-color: #fafafa;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Danh sách câu hỏi & trả lời</h2>
+
+    <table id="dataTable">
+      <thead>
+        <tr>
+          <th>Câu hỏi</th>
+          <th>Câu trả lời (HTML)</th>
+          <th>Câu trả lời kỳ vọng</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- JS sẽ render vào đây -->
+      </tbody>
+    </table>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
